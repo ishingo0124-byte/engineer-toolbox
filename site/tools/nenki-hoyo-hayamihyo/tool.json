@@ -1,0 +1,23 @@
+{
+  "slug": "nenki-hoyo-hayamihyo",
+  "title": "年忌法要の早見表｜一周忌・三回忌・七回忌はいつ",
+  "short_title": "年忌法要 早見表",
+  "description": "命日（西暦・和暦）を入れると、初七日・四十九日・百か日と、一周忌・三回忌・七回忌から五十回忌までの年月日と曜日が和暦つきの一覧で出ます。今日までに済んだ法要と次の法要が分かり、数え方の違いや2月29日の命日の扱いも注記します。",
+  "keywords": [
+    "年忌法要 早見表",
+    "一周忌 いつ",
+    "三回忌 七回忌 いつ",
+    "四十九日 計算",
+    "法要 年忌 一覧"
+  ],
+  "category": "life",
+  "related": [
+    "toshiiwai-yakudoshi",
+    "wareki-converter",
+    "day-of-week",
+    "kekkon-kinenbi"
+  ],
+  "updated": "2026-12-07",
+  "checked": "2026-12-07",
+  "prerender": "nh-table"
+}

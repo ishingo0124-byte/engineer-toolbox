@@ -1,0 +1,19 @@
+<style>
+#nh-table tr.nh-past td { color: var(--muted, #6b7280); }
+#nh-table tr.nh-next td, #nh-table tr.nh-today td { background: var(--soft); font-weight: 700; }
+</style>
+<div class="row">
+  <div class="field">
+    <label for="nh-date">命日（西暦 例:2024-06-15 / 和暦も可 例:令和6年6月15日）</label>
+    <input type="text" id="nh-date" autocomplete="off" value="2024-06-15" data-example="2024-06-15">
+  </div>
+  <div class="field">
+    <label for="nh-base">基準日（空欄なら今日）</label>
+    <input type="text" id="nh-base" autocomplete="off" value="" placeholder="空欄なら今日">
+  </div>
+</div>
+<p class="error" id="nh-error"></p>
+<div class="result" id="nh-result"></div>
+<p class="hint">入力した日付はこのページの中だけで計算し、外には送信しません。表では、済んだ法要は灰色、次の法要は太字で示します。初七日・四十九日・百か日は命日を1日目として数え、年忌は満年数で数えた同じ月日です。宗派や地域によって数え方・営み方が違います。</p>
+
+<div style="overflow-x:auto"><div id="nh-table"></div></div>

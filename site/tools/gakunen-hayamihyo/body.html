@@ -1,0 +1,18 @@
+<style>
+#gk-table tr.gk-hit td { background: var(--soft); font-weight: 700; }
+</style>
+<div class="row">
+  <div class="field">
+    <label for="gk-fy">年度（西暦 例:2026 / 空欄なら今の年度。4月始まり）</label>
+    <input type="text" id="gk-fy" inputmode="numeric" autocomplete="off" value="" placeholder="空欄なら今の年度">
+  </div>
+  <div class="field">
+    <label for="gk-birth">生年月日（任意。西暦 例:2015-02-10 / 和暦も可 例:平成27年2月10日）</label>
+    <input type="text" id="gk-birth" autocomplete="off" value="2015-02-10" data-example="2015-02-10">
+  </div>
+</div>
+<p class="error" id="gk-error"></p>
+<div class="result" id="gk-result"></div>
+<p class="hint">入力した日付はこのページの中だけで計算し、外には送信しません。年度は4月1日〜翌年3月31日で、同じ学年になるのは4月2日〜翌年4月1日生まれです。4月1日生まれは前の学年に入ります。浪人・留年・飛び級・休学は反映していません。</p>
+
+<div style="overflow-x:auto"><div id="gk-table"></div></div>

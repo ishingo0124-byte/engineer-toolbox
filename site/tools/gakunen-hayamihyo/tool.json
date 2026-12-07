@@ -1,0 +1,23 @@
+{
+  "slug": "gakunen-hayamihyo",
+  "title": "学年早見表｜何年生まれが何年生か・早生まれ対応",
+  "short_title": "学年早見表",
+  "description": "年度を選ぶと、その年度に0歳児クラスから年少・年長、小1〜小6、中学、高校、大学4年までが何年何月生まれの人かを西暦・和暦で一覧にします。年度末の年齢つき。生年月日を入れると該当学年を強調し、4月1日生まれと4月2日生まれの境界にも対応します。",
+  "keywords": [
+    "学年早見表",
+    "何年生まれ 何年生",
+    "早生まれ 学年",
+    "年少 年中 年長 生まれ年",
+    "学年 生まれ年 一覧"
+  ],
+  "category": "life",
+  "related": [
+    "school-year-table",
+    "grade-calculator",
+    "hoikuen-class",
+    "nenrei-hayamihyo"
+  ],
+  "updated": "2026-12-07",
+  "checked": "2026-12-07",
+  "prerender": "gk-table"
+}
