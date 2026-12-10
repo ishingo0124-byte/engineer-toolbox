@@ -1,0 +1,22 @@
+{
+  "slug": "icmp-type-list",
+  "title": "ICMPタイプ・コード一覧｜type 3 code 4 や ping 応答の意味を検索",
+  "short_title": "ICMP タイプ・コード一覧",
+  "description": "ICMPv4（RFC 792）とICMPv6（RFC 4443・RFC 4861）のタイプ・コード番号から意味と現場でよくある原因を即時検索。type 3 code 4（MTU不足）やICMPv6のNDPなど、ping・traceroute・tcpdumpの調査に必要な一覧です。",
+  "keywords": [
+    "ICMP タイプ コード 一覧",
+    "icmp type 3 code 4",
+    "icmpv6 タイプ 一覧",
+    "ping 応答 意味",
+    "Destination Unreachable コード"
+  ],
+  "category": "network",
+  "related": [
+    "well-known-ports",
+    "mtu-mss-calculator",
+    "iptables-rule-explainer",
+    "subnet-calculator"
+  ],
+  "updated": "2026-12-09",
+  "checked": "2026-12-09"
+}

@@ -1,0 +1,29 @@
+<style>
+  .omo-tbl { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.94em; }
+  .omo-tbl th, .omo-tbl td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  .omo-tbl th { background: var(--soft); white-space: nowrap; }
+  .omo-sub { display: block; font-size: 0.84em; color: var(--muted); margin-top: 2px; }
+  .omo-we { display: inline-block; font-size: 0.78em; padding: 1px 6px; border-radius: 999px; background: var(--soft); margin-left: 4px; }
+  @media (max-width: 600px) {
+    .omo-tbl { font-size: 0.86em; }
+    .omo-tbl th, .omo-tbl td { padding: 6px 6px; }
+  }
+</style>
+<div class="row">
+  <div class="field">
+    <label for="omo-birth">生年月日（出産予定日でも可。西暦 例:2026-04-10　和暦 例:令和8年4月10日）</label>
+    <input type="text" id="omo-birth" autocomplete="off" value="2026-04-10" data-example="2026-04-10">
+  </div>
+  <div class="field">
+    <label for="omo-sex">性別（お宮参りの目安に反映）</label>
+    <select id="omo-sex">
+      <option value="both" selected>指定なし（男女どちらも表示）</option>
+      <option value="boy">男の子（生後31日目が目安）</option>
+      <option value="girl">女の子（生後32日目が目安）</option>
+    </select>
+  </div>
+</div>
+<p class="error" id="omo-error"></p>
+<div class="result" id="omo-result"></div>
+<p class="hint" id="omo-note"></p>
+<p class="hint">「生まれた日を1日目（数え日数）」と「生まれた日を0日目（満日数）」の両方を並べています。地域や家庭・体調に合わせて日取りを前後させるのが一般的です。</p>

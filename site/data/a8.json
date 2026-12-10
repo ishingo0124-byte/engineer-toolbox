@@ -133,6 +133,8 @@
     "find-command-builder": "vps",
     "docker-run-to-compose": "vps",
     "mtu-mss-calculator": "vps",
+    "well-known-ports": "vps",
+    "icmp-type-list": "vps",
     "nginx-config-checker": "vps",
     "cert-decoder": "web",
     "ssl-cipher-decoder": "web",

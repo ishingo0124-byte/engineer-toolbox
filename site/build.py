@@ -115,6 +115,29 @@ def amazon_box(az, t):
             '<ul>%s</ul></aside>' % lis)
 
 
+def pr_inline(t):
+    """ツール直下の控えめな1行PR導線（楽天またはAmazon検索のみ。A8の1x1計測画像重複は避ける）。"""
+    slug = t["slug"]
+    m = RAKUTEN.get("tool_map", {}).get(slug)
+    if m and RAKUTEN.get("afid"):
+        links = []
+        for q, label in m["items"][:3]:
+            u = "https://search.rakuten.co.jp/search/mall/%s/" % quote(q)
+            href = "https://hb.afl.rakuten.co.jp/hgc/%s/?pc=%s" % (RAKUTEN["afid"], quote(u, safe=""))
+            links.append('<a href="%s" rel="sponsored nofollow noopener" target="_blank">%s</a>' % (html.escape(href), html.escape(label)))
+        return ('<div class="pr-inline"><span class="pr-label">PR</span><span class="pr-head">%s（楽天）:</span> %s</div>'
+                % (html.escape(m["heading"]), " · ".join(links)))
+    items = AMAZON.get("tool_map", {}).get(slug) or AMAZON.get("category_map", {}).get(t.get("category", ""))
+    if items and AMAZON.get("tag"):
+        links = [
+            '<a href="https://www.amazon.co.jp/s?k=%s&amp;i=stripbooks&amp;tag=%s" rel="sponsored nofollow noopener" target="_blank">%s</a>'
+            % (quote(q), quote(AMAZON["tag"]), html.escape(label))
+            for q, label in items[:2]
+        ]
+        return '<div class="pr-inline"><span class="pr-label">PR</span><span class="pr-head">関連する技術書（Amazon）:</span> %s</div>' % " · ".join(links)
+    return ""
+
+
 def pr_boxes(t, limit=2):
     """解説末尾の PR・ショップ枠。収益が先に立って見えないよう最大2つ（2026-10-05 AdSense 不承認を受けて）。"""
     boxes = [rakuten_box(RAKUTEN, t["slug"]), a8_box(A8, t["slug"]), shop_box(SHOP, t["slug"]), amazon_box(AMAZON, t)]
@@ -269,6 +292,7 @@ def tool_page(t, tools_by_slug, cfg, base, aff):
 <section class="tool" id="tool">
 {body}
 </section>
+{pr_inline(t)}
 {ad_slot(cfg, 'under_tool')}
 <article class="guide">
 {guide}
