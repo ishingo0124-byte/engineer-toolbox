@@ -1,11 +1,11 @@
 {
   "slug": "gengo-list",
-  "title": "元号一覧（明治大正昭和平成令和の期間・西暦対応表）",
+  "title": "元号一覧（明治・大正・昭和・平成・令和）西暦対応表と換算",
   "short_title": "元号一覧",
-  "description": "明治・大正・昭和・平成・令和の開始日と終了日、年数を一覧表に整理。「昭和64年=平成元年=1989年」など改元年の扱いを明記し、元号と年から西暦、西暦から元号への換算もその場でできます。",
-  "keywords": ["元号 一覧", "明治大正昭和平成令和", "昭和 年号 西暦", "明治45年 西暦", "改元 日"],
+  "description": "明治・大正・昭和・平成・令和の開始日・終了日・年数と西暦対応表を一覧整理。令和8年（2026年）・令和9年（2027年）や昭和64年=平成元年など改元日の扱いも明記し、元号⇄西暦を即時換算できます。",
+  "keywords": ["元号 一覧", "明治大正昭和平成令和", "昭和 年号 西暦", "令和 西暦 一覧", "改元 日"],
   "category": "life",
-  "related": ["wareki-converter", "nenrei-hayamihyo", "age-to-birth-year"],
-  "updated": "2026-10-08",
-  "checked": "2026-10-08"
+  "related": ["wareki-converter", "nenrei-hayamihyo", "age-to-birth-year", "school-year-table"],
+  "updated": "2026-12-10",
+  "checked": "2026-12-10"
 }
